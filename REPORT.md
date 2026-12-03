@@ -24,7 +24,7 @@ Dùng số ảnh trong `selections/roundN.txt` làm mẫu số. Lấy số box t
 | Vòng | Số ảnh đã duyệt / số ảnh được chọn | Số box giữ / chỉnh / đổi lớp / thêm / xóa | ID ảnh bất định tiêu biểu và vì sao model phân vân |
 |---|---:|---|---|
 | round1 | 15 / 15 | 37 / 18 / 1 / 11 / 8 | `d19_167.jpg` (uncertainty 0.9453): khung lưới rơ-moóc và xe bị che/chói; model gán rơ-moóc là `car` và bỏ sót xe tải thùng kín. `d19_230.jpg`: box người chưa tách đủ hai người. [Ghi chú lượt rà của Codex](labels/round1.notes.md). |
-| round2 | … | … | … |
+| round2 | 15 / 15 | 41 / 6 / 3 / 6 / 10 | `d19_012.jpg` (uncertainty 0.8938): ảnh chói, xe bị cây che, van thân kín cần sửa lớp; đây là các yếu tố có thể làm model phân vân. `d19_093.jpg`: xe buýt bị gán `truck`. [Ghi chú lượt rà của Codex](labels/round2.notes.md). |
 
 Nếu đã hoàn thành vòng 3, thêm một dòng vào bảng.
 
