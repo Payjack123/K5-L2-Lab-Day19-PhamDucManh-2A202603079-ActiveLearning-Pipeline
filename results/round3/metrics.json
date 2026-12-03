@@ -1,0 +1,79 @@
+{
+  "classes": {
+    "car": {
+      "gt": 84,
+      "tp": 78,
+      "fp": 13,
+      "fn": 6,
+      "ap50": 0.9257287742135271,
+      "precision": 0.8571428571428571,
+      "recall": 0.9285714285714286,
+      "f1": 0.8914285714285715
+    },
+    "truck": {
+      "gt": 12,
+      "tp": 7,
+      "fp": 4,
+      "fn": 5,
+      "ap50": 0.658143547273982,
+      "precision": 0.6363636363636364,
+      "recall": 0.5833333333333334,
+      "f1": 0.6086956521739131
+    },
+    "pedestrian": {
+      "gt": 15,
+      "tp": 5,
+      "fp": 2,
+      "fn": 10,
+      "ap50": 0.6103858130173919,
+      "precision": 0.7142857142857143,
+      "recall": 0.3333333333333333,
+      "f1": 0.45454545454545453
+    }
+  },
+  "map50": 0.7314193781683004,
+  "precision": 0.8256880733944955,
+  "recall": 0.8108108108108109,
+  "f1": 0.8181818181818182,
+  "test_sha256": "742aaad12ad3a2481a2520b855d87c0ea27144e1e2051f8d0bd451a181e92440",
+  "test_images": 30,
+  "train_images": 65,
+  "images_per_round": {
+    "round0": 20,
+    "round1": 15,
+    "round2": 15,
+    "round3": 15
+  },
+  "weights": "yolo26n.pt",
+  "config": {
+    "epochs": 50,
+    "imgsz": 640,
+    "batch": 8,
+    "freeze": 23,
+    "optimizer": "AdamW",
+    "lr0": 0.001,
+    "lrf": 0.1,
+    "warmup_epochs": 2,
+    "nbs": 8,
+    "mosaic": 0.5,
+    "close_mosaic": 10,
+    "scale": 0.3,
+    "fliplr": 0.5,
+    "seed": 19,
+    "deterministic": true,
+    "workers": 2,
+    "val": false,
+    "plots": false
+  },
+  "model_sha256": "ab3af8bf7ccde68d0b4e285241bf8550bf2170286573d9d2a8f3b1e9c0bd78ae",
+  "train_labels_sha256": {
+    "round0": "8b60defd835f203802705316e50674481535e5cf604f6401e7b0cdbe25787e28",
+    "round1": "28e5b923968da4f627d2218ca6bf4e4f8f0a4cfa30e644c0fb9aeaf941a611e0",
+    "round2": "79ff2143ce41a64ba6a56559902d9f11fb4570aa5a34412b31512d175f54513f",
+    "round3": "a286a419705903525a8d6fdbfe6a4fabc140369f44ac5c3fc758f04000cbe9df"
+  },
+  "versions": {
+    "ultralytics": "8.4.215",
+    "torch": "2.14.1+cu130"
+  }
+}

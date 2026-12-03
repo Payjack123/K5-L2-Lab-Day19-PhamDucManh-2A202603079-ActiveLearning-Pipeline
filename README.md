@@ -2,6 +2,17 @@
 
 **K5 L2 · Bài cá nhân · 240 phút · 100 điểm**
 
+## Kết quả thực hiện
+
+Đã có kết quả baseline và các vòng round0–round3 trên cùng bộ test 30 ảnh đã chốt. Tập train cuối có 65 ảnh; model cuối là round3, mAP50 **73,14%**, Precision **82,57%**, Recall **81,08%**, F1 **81,82%**. Round2 đạt mAP50 cao nhất trong lượt chạy: **73,67%**.
+
+- [Báo cáo và phân tích lỗi](REPORT.md)
+- [Bảng kết quả đầy đủ từng phase](results/summary.md)
+- [Model vòng cuối](models/final.pt) · [Kết quả round3](results/round3/metrics.json)
+
+Codex hỗ trợ gán/soát nhãn và tổng hợp báo cáo; nguồn nhãn, thống kê chỉnh sửa và giới hạn phép đo được ghi trong báo cáo và `labels/*.notes.md`.
+
+
 Bạn sẽ gán nhãn một bộ test cố định, chọn ảnh và huấn luyện YOLO26. Sau vòng đầu, model chọn những ảnh mà nó dự đoán kém chắc chắn để bạn kiểm và sửa nhãn. Cuối bài, bạn so sánh các vòng trên cùng bộ test.
 
 ```text
